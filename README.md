@@ -25,7 +25,7 @@ I'm passionate about building web applications, designing backend systems, and t
 I enjoy working across the stack, exploring how different technologies fit together, and writing software that is clean, reliable, and maintainable.
 
 - 🎓 Software Engineering · UIT, VNU-HCM (2022–2026)
-- 📊 GPA: 3.65 / 4.00
+- 📊 GPA: 9.13 / 10.00 (3.65 / 4.00)
 - 💻 Focus: Full-stack Development & Backend Engineering
 - 🚀 WeCamp at NAB Innovation Centre Vietnam
 
