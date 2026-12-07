@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A12,50:14532D,100:22C55E&height=180&section=header&text=Kim%20Phung&fontSize=64&fontColor=FFFFFF&fontAlignY=40&desc=FULL-STACK%20SOFTWARE%20ENGINEER&descSize=15&descAlignY=62" width="100%" />
 
-### Contributing my skills - Creating value - Growing through every challenge.
+### Contributing my skills - Creating value - Growing through every challenge
 
 <div align="center">
 
