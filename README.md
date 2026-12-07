@@ -1,6 +1,10 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A12,50:14532D,100:22C55E&height=180&section=header&text=Kim%20Phung&fontSize=64&fontColor=FFFFFF&fontAlignY=40&desc=FULL-STACK%20SOFTWARE%20ENGINEER&descSize=15&descAlignY=62" width="100%" />
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=600&height=70&lines=Hi%2C+I'm+Kim+Phung;Full-Stack+Software+Engineer" alt="Typing SVG" />
+
+</div>
 
 ### Contributing my skills - Creating value - Growing through every challenge
 
@@ -127,6 +131,6 @@ I enjoy working across the stack, exploring how different technologies fit toget
 
 **Dream big - Work hard - Stay focused**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A12,50:14532D,100:22C55E&height=90&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22C55E,50:14532D,100:071A12&height=4&section=footer" width="100%" />
 
 </div>
